@@ -13,14 +13,14 @@
 - MsgQueue ： 用于输出训练结果，训练结果以 StepResult 结构体形式保存
 
 ## 内置结构体
-### DataFile
+### 训练配置文件 DataFile
 - Classes ：目标分类的所有种类数，与下方 Names 文件中的行数相对应
 - Train ： 设置一个 .txt 结尾的文件路径，程序将自动生成改文件
 - Valid ：设置一个 .txt 结尾的文件路径，程序将自动生成改文件
 - Names ：目标分类的名称列表文件，选择 .names 文件路径
 - Backup ： 设置一个备份目录，训练结果将自动保存在该目录下
 
-### StepResult
+### 每轮训练结果 StepResult
 - Iterations ： 当前轮数
 - AvgLoss ：
 - Rate
