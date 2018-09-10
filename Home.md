@@ -21,11 +21,11 @@
 - Backup ： 设置一个备份目录，训练结果将自动保存在该目录下
 
 ### 每轮训练结果 StepResult
-- Iterations ： 当前轮数
-- AvgLoss ：
-- Rate
-- Time
-- images
+- Iterations ： 当前批数
+- AvgLoss ： 平均损失
+- Rate ： 当前学习率
+- Time ： 当前batch耗时
+- images ： 总共训练图片数量
 
 ## 方法
 ### public void prepareData(DataFile dataFile) 
