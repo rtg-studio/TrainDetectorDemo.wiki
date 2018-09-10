@@ -24,7 +24,7 @@
 - Iterations ： 当前批数
 - AvgLoss ： 平均损失
 - Rate ： 当前学习率
-- Time ： 当前batch耗时
+- Time ： 当前批耗时
 - images ： 总共训练图片数量
 
 ## 方法
